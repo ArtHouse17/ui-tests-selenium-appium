@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Результаты UI-тестов · 14 декабря 2026</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#162b43;font:16px/1.5 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1020px;margin:auto;padding:32px 26px 42px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #d1dbe5;padding-bottom:16px;gap:10px}
+header strong{letter-spacing:.1em;font-size:13px;display:flex;align-items:center;gap:10px}
+svg{width:28px;height:28px}time,.note{color:#51657b;font-size:14px}h1{font-size:clamp(27px,4.1vw,39px);line-height:1.18;letter-spacing:-.03em;margin:27px 0 8px}
+p{margin:0}h2{font-size:21px;margin:26px 0 12px;letter-spacing:-.02em}.runs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+article,.results{background:#fff;border:1px solid #d9e1ea;border-radius:13px}
+article{padding:16px 20px}.caption{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:650}
+em{font-style:normal;font-size:12px;background:#edf2f7;padding:3px 8px;border-radius:5px;color:#39526b}
+b{font-size:26px;display:inline-block;letter-spacing:-.03em;margin:9px 10px 9px 0;color:#076646}
+.time{color:#51657b;font-size:14px;white-space:nowrap}a{display:block;color:#145fa8;font-weight:600;text-decoration:none;width:fit-content;font-size:14px}a:hover{text-decoration:underline}i{font-style:normal}
+.results{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px;text-align:left}
+th,td{padding:9px 17px;border-bottom:1px solid #e5eaf0}th{font-weight:500}td,thead th:not(:first-child){text-align:right}
+thead th{background:#eaf0f6;font-size:13px;font-weight:600;color:#324b62}
+tbody tr:last-child>*{border:0}tbody tr:hover{background:#f3f9fc}td span{font-weight:700;color:#067952;margin-right:5px}
+.results+.note{margin-top:9px}aside{margin-top:24px;border-left:4px solid #bd791f;border-radius:0 10px 10px 0;background:#fff7e9;padding:14px 20px}
+aside h2{margin:0 0 4px;color:#70440c;font-size:17px}aside p{color:#5c482d;font-size:15px}
+footer{margin-top:20px;color:#536980;font-size:13px}code{font-size:.93em}
+@media(max-width:670px){main{padding:18px 14px 25px}.runs{grid-template-columns:1fr;gap:9px}article{padding:12px 15px}article b{font-size:20px;margin-bottom:0}article a{float:right;margin-top:15px}header strong{font-size:11px}time{font-size:12px}th,td{padding:9px 12px}}
+@media print{body{background:white}main{padding:0}article a{display:none}tr,article,aside{break-inside:avoid}th,td{padding:6px}}
+</style>
+</head>
+<body>
+<main>
+<header><strong><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#163c60"/><path fill="none" d="m7 16 6 6L25 10" stroke="#68ecc0" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>UI / SELENIUM + APPIUM</strong><time datetime="2026-12-14">14 декабря 2026</time></header>
+<h1>Все 30 веб-проверок прошли</h1>
+<p class="note">The Internet · 9 сценариев, 10 проверок в каждом прогоне · Ошибок и пропусков нет</p>
+<section class="runs" aria-label="Прогоны в браузерах">
+<article>
+<div class="caption">Chrome <em>JDK 21</em></div>
+<b>10 из 10</b><span class="time">93,18 с</span>
+<a href="chrome-jdk21.html">Отчёт TestNG <i aria-hidden="true">↗</i></a>
+</article>
+<article>
+<div class="caption">Edge <em>JDK 21</em></div>
+<b>10 из 10</b><span class="time">78,38 с</span>
+<a href="edge-jdk21.html">Отчёт TestNG <i aria-hidden="true">↗</i></a>
+</article>
+<article>
+<div class="caption">Chrome <em>JDK 25</em></div>
+<b>10 из 10</b><span class="time">76,12 с</span>
+<a href="chrome-jdk25.html">Отчёт TestNG <i aria-hidden="true">↗</i></a>
+</article>
+</section>
+<h2>Время выполнения по сценариям</h2>
+<div class="results" tabindex="0" role="region" aria-label="Результаты и длительность в секундах">
+<table>
+<thead><tr><th scope="col">Сценарий</th><th scope="col">Chrome · 21</th><th scope="col">Edge · 21</th><th scope="col">Chrome · 25</th></tr></thead>
+<tbody>
+<tr><th scope="row" title="addAndRemoveElements">Добавление и удаление кнопок</th><td><span aria-label="Пройдено">✓</span> 2,27</td><td><span aria-label="Пройдено">✓</span> 1,78</td><td><span aria-label="Пройдено">✓</span> 1,58</td></tr>
+<tr><th scope="row" title="checkboxesAreIndependent">Независимое переключение флажков</th><td><span aria-label="Пройдено">✓</span> 1,42</td><td><span aria-label="Пройдено">✓</span> 1,29</td><td><span aria-label="Пройдено">✓</span> 1,37</td></tr>
+<tr><th scope="row" title="chooseDropdownOption">Выбор из списка · Option 1</th><td><span aria-label="Пройдено">✓</span> 1,70</td><td><span aria-label="Пройдено">✓</span> 1,58</td><td><span aria-label="Пройдено">✓</span> 0,91</td></tr>
+<tr><th scope="row" title="chooseDropdownOption">Выбор из списка · Option 2</th><td><span aria-label="Пройдено">✓</span> 11,97</td><td><span aria-label="Пройдено">✓</span> 1,01</td><td><span aria-label="Пройдено">✓</span> 1,45</td></tr>
+<tr><th scope="row" title="clearingUnknownQueryRestoresCatalog">Очистка фильтра после пустой выдачи</th><td><span aria-label="Пройдено">✓</span> 0,12</td><td><span aria-label="Пройдено">✓</span> 0,12</td><td><span aria-label="Пройдено">✓</span> 0,12</td></tr>
+<tr><th scope="row" title="dismissConfirmation">Отмена подтверждения</th><td><span aria-label="Пройдено">✓</span> 1,25</td><td><span aria-label="Пройдено">✓</span> 0,93</td><td><span aria-label="Пройдено">✓</span> 1,01</td></tr>
+<tr><th scope="row" title="filterIgnoresCase">Фильтр без учёта регистра</th><td><span aria-label="Пройдено">✓</span> 0,06</td><td><span aria-label="Пройдено">✓</span> 0,07</td><td><span aria-label="Пройдено">✓</span> 0,05</td></tr>
+<tr><th scope="row" title="navigateToSectionAndBack">Переход в раздел и возврат на главную</th><td><span aria-label="Пройдено">✓</span> 1,99</td><td><span aria-label="Пройдено">✓</span> 1,69</td><td><span aria-label="Пройдено">✓</span> 2,04</td></tr>
+<tr><th scope="row" title="submitPrompt">Ввод кириллицы в диалоге</th><td><span aria-label="Пройдено">✓</span> 1,34</td><td><span aria-label="Пройдено">✓</span> 1,21</td><td><span aria-label="Пройдено">✓</span> 1,54</td></tr>
+<tr><th scope="row" title="waitForRenderedContent">Динамическая загрузка элемента</th><td><span aria-label="Пройдено">✓</span> 7,56</td><td><span aria-label="Пройдено">✓</span> 7,01</td><td><span aria-label="Пройдено">✓</span> 6,99</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">В таблице указано время тестовых методов в секундах. Общая длительность каждого прогона включает открытие и закрытие браузеров.</p>
+<aside><h2>Wikipedia для Android · 6 проверок не запущены на устройстве</h2>
+<p>Appium 4.1.0 принял запрос на создание сессии. Запуск остановился до открытия Wikipedia, так как Android SDK не настроен. Эти проверки исключены из результатов браузеров.</p></aside>
+<footer>Windows · Chrome 159.0.8154.58 · Edge 159.0.4402.55 · JDK 21.0.5 и 25.0.1 · Источник данных — TestNG 7.11.0</footer>
+</main>
+</body>
+</html>

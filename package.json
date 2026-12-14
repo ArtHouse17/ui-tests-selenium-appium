@@ -1,0 +1,19 @@
+{
+  "name": "ui-tests-selenium-appium",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": "^22.22.2 || ^24.15.0 || >=26.0.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "drivers": "appium driver list --installed",
+    "doctor": "appium driver doctor uiautomator2",
+    "appium": "appium --address 127.0.0.1 --port 4723",
+    "wiki:download": "node scripts/download-wikipedia.mjs"
+  },
+  "dependencies": {
+    "appium": "4.1.0",
+    "appium-uiautomator2-driver": "10.8.6"
+  }
+}
