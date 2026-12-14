@@ -19,18 +19,46 @@ b{font-size:26px;display:inline-block;letter-spacing:-.03em;margin:9px 10px 9px 
 th,td{padding:9px 17px;border-bottom:1px solid #e5eaf0}th{font-weight:500}td,thead th:not(:first-child){text-align:right}
 thead th{background:#eaf0f6;font-size:13px;font-weight:600;color:#324b62}
 tbody tr:last-child>*{border:0}tbody tr:hover{background:#f3f9fc}td span{font-weight:700;color:#067952;margin-right:5px}
-.results+.note{margin-top:9px}aside{margin-top:24px;border-left:4px solid #bd791f;border-radius:0 10px 10px 0;background:#fff7e9;padding:14px 20px}
-aside h2{margin:0 0 4px;color:#70440c;font-size:17px}aside p{color:#5c482d;font-size:15px}
-footer{margin-top:20px;color:#536980;font-size:13px}code{font-size:.93em}
-@media(max-width:670px){main{padding:18px 14px 25px}.runs{grid-template-columns:1fr;gap:9px}article{padding:12px 15px}article b{font-size:20px;margin-bottom:0}article a{float:right;margin-top:15px}header strong{font-size:11px}time{font-size:12px}th,td{padding:9px 12px}}
-@media print{body{background:white}main{padding:0}article a{display:none}tr,article,aside{break-inside:avoid}th,td{padding:6px}}
+.results+.note{margin-top:9px}.runs.mobile{grid-template-columns:repeat(2,1fr);margin:14px 0}.mobile .caption{gap:14px}#mobile-title{margin-top:23px}.results{margin-top:14px}h2{margin-bottom:6px}footer{margin-top:20px;color:#536980;font-size:13px}code{font-size:.93em}
+@media(max-width:670px){main{padding:18px 14px 25px}.runs{grid-template-columns:1fr;gap:9px}article{padding:12px 15px}article b{font-size:20px;margin-bottom:0}article a{float:right;margin-top:15px}header strong{font-size:11px}time{font-size:12px}th,td{padding:9px 12px}.runs.mobile{grid-template-columns:1fr}th[scope="row"]{white-space:normal;min-width:160px}.mobile .caption{flex-wrap:wrap}thead th:not(:first-child){white-space:normal;min-width:80px}}
+@media print{body{background:white}main{padding:0}article a{display:none}tr,article{break-inside:avoid}th,td{padding:6px}}
 </style>
 </head>
 <body>
 <main>
 <header><strong><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#163c60"/><path fill="none" d="m7 16 6 6L25 10" stroke="#68ecc0" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/></svg>UI / SELENIUM + APPIUM</strong><time datetime="2026-12-14">14 декабря 2026</time></header>
-<h1>Все 30 веб-проверок прошли</h1>
-<p class="note">The Internet · 9 сценариев, 10 проверок в каждом прогоне · Ошибок и пропусков нет</p>
+<h1>Все проверки прошли</h1>
+<p class="note">Wikipedia для Android и The Internet · 14 сценариев · 5 полных прогонов без ошибок и пропусков</p>
+<section aria-labelledby="mobile-title">
+<h2 id="mobile-title">Wikipedia для Android</h2>
+<p class="note">Pixel 6 · Android 14, API 34 · x86_64 · en-US · Wikipedia 2.7.50524 · Appium 4.1.0 · UiAutomator2 10.8.6</p>
+<div class="runs mobile"><article>
+<div class="caption">Первый запуск <em>21:26:12 МСК</em></div>
+<b>6 из 6</b><span class="time">68,68 с</span>
+<a href="android-14.html">Отчёт TestNG <i aria-hidden="true">↗</i></a>
+</article>
+<article>
+<div class="caption">После перезапуска <em>21:28:58 МСК</em></div>
+<b>6 из 6</b><span class="time">63,14 с</span>
+<a href="android-14-repeat.html">Отчёт TestNG <i aria-hidden="true">↗</i></a>
+</article></div>
+<div class="results" tabindex="0" role="region" aria-label="Мобильные тесты, длительность в секундах">
+<table>
+<thead><tr><th scope="col">Сценарий</th><th scope="col">Первый запуск, с</th><th scope="col">Повторный, с</th></tr></thead>
+<tbody>
+<tr><th scope="row" title="homeShowsSearchControls">Поиск в ленте и вкладка Search</th><td><span aria-label="Пройдено">✓</span> 0,11</td><td><span aria-label="Пройдено">✓</span> 0,11</td></tr>
+<tr><th scope="row" title="freshHistoryIsEmpty">Пустая история на вкладке Search</th><td><span aria-label="Пройдено">✓</span> 0,86</td><td><span aria-label="Пройдено">✓</span> 0,80</td></tr>
+<tr><th scope="row" title="searchReturnsPlanet">Поиск по запросу earth → Earth</th><td><span aria-label="Пройдено">✓</span> 7,05</td><td><span aria-label="Пройдено">✓</span> 3,60</td></tr>
+<tr><th scope="row" title="searchReturnsPlanet">Поиск по запросу saturn → Saturn</th><td><span aria-label="Пройдено">✓</span> 3,83</td><td><span aria-label="Пройдено">✓</span> 5,51</td></tr>
+<tr><th scope="row" title="clearSearchResults">Очистка результатов поиска Saturn</th><td><span aria-label="Пройдено">✓</span> 8,56</td><td><span aria-label="Пройдено">✓</span> 7,70</td></tr>
+<tr><th scope="row" title="openEarthArticle">Открытие статьи Earth и проверка заголовка</th><td><span aria-label="Пройдено">✓</span> 10,33</td><td><span aria-label="Пройдено">✓</span> 8,26</td></tr>
+</tbody>
+</table>
+</div>
+<p class="note">Перед повторным прогоном эмулятор и Appium запущены заново. Каждая проверка выполнялась в отдельной сессии с очищенными данными Wikipedia.</p>
+</section>
+<h2>The Internet в браузерах</h2>
+<p class="note">9 сценариев · 10 проверок в каждом прогоне · Цифры 21 и 25 в таблице обозначают версии JDK.</p>
 <section class="runs" aria-label="Прогоны в браузерах">
 <article>
 <div class="caption">Chrome <em>JDK 21</em></div>
@@ -48,7 +76,6 @@ footer{margin-top:20px;color:#536980;font-size:13px}code{font-size:.93em}
 <a href="chrome-jdk25.html">Отчёт TestNG <i aria-hidden="true">↗</i></a>
 </article>
 </section>
-<h2>Время выполнения по сценариям</h2>
 <div class="results" tabindex="0" role="region" aria-label="Результаты и длительность в секундах">
 <table>
 <thead><tr><th scope="col">Сценарий</th><th scope="col">Chrome · 21</th><th scope="col">Edge · 21</th><th scope="col">Chrome · 25</th></tr></thead>
@@ -66,10 +93,8 @@ footer{margin-top:20px;color:#536980;font-size:13px}code{font-size:.93em}
 </tbody>
 </table>
 </div>
-<p class="note">В таблице указано время тестовых методов в секундах. Общая длительность каждого прогона включает открытие и закрытие браузеров.</p>
-<aside><h2>Wikipedia для Android · 6 проверок не запущены на устройстве</h2>
-<p>Appium 4.1.0 принял запрос на создание сессии. Запуск остановился до открытия Wikipedia, так как Android SDK не настроен. Эти проверки исключены из результатов браузеров.</p></aside>
-<footer>Windows · Chrome 159.0.8154.58 · Edge 159.0.4402.55 · JDK 21.0.5 и 25.0.1 · Источник данных — TestNG 7.11.0</footer>
+<p class="note">В обеих таблицах показано время тестовых методов в секундах. Общая длительность каждого прогона также включает подготовку и завершение сессий.</p>
+<footer>Windows 10 · Android Emulator 37.3.10 · Chrome 159.0.8154.58 · Edge 159.0.4402.55 · JDK 21.0.5 и 25.0.1 · Источник данных — TestNG 7.11.0</footer>
 </main>
 </body>
 </html>
